@@ -5,7 +5,7 @@ Use the two buttons to move the paddle left and right to catch them.
 You have 30 seconds so, catch as many circles as you can before time runs out.
 Your score is shown on screen at the end of the round.
 
-Before you start here are some possible additions/improvements: 
+Before you start here are some possible additions/improvements you can add to your project: 
 - Increasing difficulty (faster drop speed over time)
 - High score saved across resets
 - Sound effects via a buzzer
