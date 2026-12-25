@@ -45,9 +45,8 @@ Connect the ESP32 via USB.
 Select the correct COM port under Tools > Port.
 Upload DropCatch.ino.
 
-
 # Game Logic Overview
-- Paddle: horizontal position updated based on button state, moving left/right within the screen bounds.
+- Paddle: horizontal position updated based on button state, moving left/right within the screen boundary.
 - Circles: spawned at random x-positions at the top of the screen, fall at a fixed speed each frame.
 - Collision detection: a circle is "caught" when its position overlaps the paddle's x-range at the paddle's y-position.
 - Timer: a 30-second countdown starts when the game begins; game ends and final score displays when it hits zero.
