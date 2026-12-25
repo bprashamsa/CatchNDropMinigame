@@ -30,11 +30,12 @@ Before you start here are some possible additions/improvements you can add to yo
 - Right button	(fill in GPIO) → GND
 
 # Software Setup:
+
 1. Arduino IDE setup
 Install the ESP32 board package via Boards Manager if you haven't already.
 Select your ESP32 Dev Module under Tools > Board.
 
-2. Install libraries
+3. Install libraries
 Via Library Manager:
 Adafruit_SSD1306
 Adafruit_GFX (required by Adafruit_SSD1306)
