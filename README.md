@@ -13,7 +13,7 @@ Before you start here are some possible additions/improvements you can add to yo
 - Different modes to the game, easy, medium, or hard
 - Customizable "circles"
 
-# Hardware: (Qty included)
+# Hardware: (Quantity included)
 - ESP32 Dev Module | COUNT: 1
 - 1.3" OLED screen | COUNT: 1
 - 6x6x5mm Tactile Push Buttons | COUNT: 2
